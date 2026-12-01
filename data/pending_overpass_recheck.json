@@ -1,7 +1,7 @@
 [
   {
     "changeset_id": 189618826,
-    "overpass_attempts": 4,
+    "overpass_attempts": 5,
     "meta_fetch_failures": 0,
     "first_flagged_utc": "2026-09-27T22:01:46.318382+00:00"
   },
@@ -271432,5 +271432,77 @@
     "overpass_attempts": 1,
     "meta_fetch_failures": 0,
     "first_flagged_utc": "2026-12-01T03:02:34.528448+00:00"
+  },
+  {
+    "changeset_id": 192684027,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-01T04:02:11.896865+00:00"
+  },
+  {
+    "changeset_id": 192683953,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-01T04:02:12.357924+00:00"
+  },
+  {
+    "changeset_id": 192683904,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-01T04:02:12.865425+00:00"
+  },
+  {
+    "changeset_id": 192683837,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-01T04:02:13.320221+00:00"
+  },
+  {
+    "changeset_id": 192683787,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-01T04:02:13.789267+00:00"
+  },
+  {
+    "changeset_id": 192683726,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-01T04:02:14.715269+00:00"
+  },
+  {
+    "changeset_id": 192683719,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-01T04:02:15.185033+00:00"
+  },
+  {
+    "changeset_id": 192683302,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-01T04:02:16.120571+00:00"
+  },
+  {
+    "changeset_id": 192683059,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-01T04:02:17.029478+00:00"
+  },
+  {
+    "changeset_id": 192682819,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-01T04:02:17.952574+00:00"
+  },
+  {
+    "changeset_id": 192682599,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-01T04:02:19.345537+00:00"
+  },
+  {
+    "changeset_id": 192682446,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-01T04:02:20.300831+00:00"
   }
 ]
