@@ -1,7 +1,7 @@
 [
   {
     "changeset_id": 189617881,
-    "overpass_attempts": 11,
+    "overpass_attempts": 12,
     "meta_fetch_failures": 0,
     "first_flagged_utc": "2026-09-27T22:02:45.209854+00:00"
   },
@@ -298804,5 +298804,17 @@
     "overpass_attempts": 1,
     "meta_fetch_failures": 0,
     "first_flagged_utc": "2026-12-08T04:00:56.244975+00:00"
+  },
+  {
+    "changeset_id": 192984642,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-08T05:00:39.868241+00:00"
+  },
+  {
+    "changeset_id": 192984478,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-08T05:00:40.176447+00:00"
   }
 ]
