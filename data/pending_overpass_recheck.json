@@ -1,295 +1,7 @@
 [
   {
-    "changeset_id": 189715025,
-    "overpass_attempts": 2,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T08:31:31.196538+00:00"
-  },
-  {
-    "changeset_id": 189715016,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T08:31:31.513058+00:00"
-  },
-  {
-    "changeset_id": 189715006,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T08:31:31.832723+00:00"
-  },
-  {
-    "changeset_id": 189714954,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T08:31:32.428156+00:00"
-  },
-  {
-    "changeset_id": 189714932,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T08:31:32.750757+00:00"
-  },
-  {
-    "changeset_id": 189715271,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T08:36:14.322934+00:00"
-  },
-  {
-    "changeset_id": 189715175,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T08:36:14.911664+00:00"
-  },
-  {
-    "changeset_id": 189715148,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T08:36:15.473921+00:00"
-  },
-  {
-    "changeset_id": 189715147,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T08:36:16.026366+00:00"
-  },
-  {
-    "changeset_id": 189715443,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T08:41:12.775909+00:00"
-  },
-  {
-    "changeset_id": 189715416,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T08:41:13.708399+00:00"
-  },
-  {
-    "changeset_id": 189715384,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T08:41:14.178983+00:00"
-  },
-  {
-    "changeset_id": 189715375,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T08:41:14.655462+00:00"
-  },
-  {
-    "changeset_id": 189715364,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T08:41:15.114963+00:00"
-  },
-  {
-    "changeset_id": 189715473,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T08:46:20.288725+00:00"
-  },
-  {
-    "changeset_id": 189715866,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T08:51:21.168686+00:00"
-  },
-  {
-    "changeset_id": 189715757,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T08:51:22.210870+00:00"
-  },
-  {
-    "changeset_id": 189716041,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T08:56:19.601802+00:00"
-  },
-  {
-    "changeset_id": 189716022,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T08:56:20.072517+00:00"
-  },
-  {
-    "changeset_id": 189715981,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T08:56:20.526932+00:00"
-  },
-  {
-    "changeset_id": 189715938,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T08:56:21.439391+00:00"
-  },
-  {
-    "changeset_id": 189715896,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T08:56:21.956584+00:00"
-  },
-  {
-    "changeset_id": 189716213,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:01:28.118444+00:00"
-  },
-  {
-    "changeset_id": 189716159,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:01:28.438469+00:00"
-  },
-  {
-    "changeset_id": 189716108,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:01:28.774969+00:00"
-  },
-  {
-    "changeset_id": 189716481,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:06:09.506208+00:00"
-  },
-  {
-    "changeset_id": 189716379,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:06:10.148991+00:00"
-  },
-  {
-    "changeset_id": 189716678,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:11:17.778447+00:00"
-  },
-  {
-    "changeset_id": 189716648,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:11:18.075810+00:00"
-  },
-  {
-    "changeset_id": 189716640,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:11:18.404983+00:00"
-  },
-  {
-    "changeset_id": 189716628,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:11:18.721487+00:00"
-  },
-  {
-    "changeset_id": 189716578,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:11:19.054130+00:00"
-  },
-  {
-    "changeset_id": 189716545,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:11:19.352136+00:00"
-  },
-  {
-    "changeset_id": 189716519,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:11:19.999805+00:00"
-  },
-  {
-    "changeset_id": 189716507,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:11:20.324083+00:00"
-  },
-  {
-    "changeset_id": 189716736,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:16:16.074258+00:00"
-  },
-  {
-    "changeset_id": 189717028,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:21:12.531391+00:00"
-  },
-  {
-    "changeset_id": 189717012,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:21:12.831246+00:00"
-  },
-  {
-    "changeset_id": 189716994,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:21:13.129526+00:00"
-  },
-  {
-    "changeset_id": 189717297,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:26:14.749973+00:00"
-  },
-  {
-    "changeset_id": 189717278,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:26:15.128541+00:00"
-  },
-  {
-    "changeset_id": 189717215,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:26:15.614746+00:00"
-  },
-  {
-    "changeset_id": 189717156,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:26:15.967998+00:00"
-  },
-  {
-    "changeset_id": 189717114,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:26:16.310191+00:00"
-  },
-  {
-    "changeset_id": 189717451,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:31:16.548777+00:00"
-  },
-  {
-    "changeset_id": 189717443,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:31:16.848117+00:00"
-  },
-  {
-    "changeset_id": 189717339,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:31:16.983941+00:00"
-  },
-  {
-    "changeset_id": 189717671,
-    "overpass_attempts": 1,
-    "meta_fetch_failures": 0,
-    "first_flagged_utc": "2026-09-29T09:36:12.899995+00:00"
-  },
-  {
     "changeset_id": 189717632,
-    "overpass_attempts": 1,
+    "overpass_attempts": 2,
     "meta_fetch_failures": 0,
     "first_flagged_utc": "2026-09-29T09:36:13.724382+00:00"
   },
@@ -449236,5 +448948,185 @@
     "overpass_attempts": 1,
     "meta_fetch_failures": 0,
     "first_flagged_utc": "2026-12-31T05:01:34.658918+00:00"
+  },
+  {
+    "changeset_id": 194044813,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:39.392171+00:00"
+  },
+  {
+    "changeset_id": 194044801,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:39.567403+00:00"
+  },
+  {
+    "changeset_id": 194044748,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:39.744206+00:00"
+  },
+  {
+    "changeset_id": 194044612,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:40.670464+00:00"
+  },
+  {
+    "changeset_id": 194044562,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:40.848403+00:00"
+  },
+  {
+    "changeset_id": 194044527,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:41.867910+00:00"
+  },
+  {
+    "changeset_id": 194044499,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:42.050260+00:00"
+  },
+  {
+    "changeset_id": 194044418,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:42.512031+00:00"
+  },
+  {
+    "changeset_id": 194044393,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:43.526231+00:00"
+  },
+  {
+    "changeset_id": 194044377,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:44.455097+00:00"
+  },
+  {
+    "changeset_id": 194044336,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:45.659645+00:00"
+  },
+  {
+    "changeset_id": 194044319,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:45.840330+00:00"
+  },
+  {
+    "changeset_id": 194044280,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:46.013800+00:00"
+  },
+  {
+    "changeset_id": 194044233,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:46.188890+00:00"
+  },
+  {
+    "changeset_id": 194044218,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:46.560326+00:00"
+  },
+  {
+    "changeset_id": 194044151,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:47.017337+00:00"
+  },
+  {
+    "changeset_id": 194043987,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:47.524678+00:00"
+  },
+  {
+    "changeset_id": 194043844,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:48.016741+00:00"
+  },
+  {
+    "changeset_id": 194043792,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:48.490878+00:00"
+  },
+  {
+    "changeset_id": 194043781,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:48.674762+00:00"
+  },
+  {
+    "changeset_id": 194043502,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:48.861699+00:00"
+  },
+  {
+    "changeset_id": 194043471,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:49.523959+00:00"
+  },
+  {
+    "changeset_id": 194043374,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:50.158309+00:00"
+  },
+  {
+    "changeset_id": 194043253,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:51.090838+00:00"
+  },
+  {
+    "changeset_id": 194043198,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:51.545318+00:00"
+  },
+  {
+    "changeset_id": 194043161,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:52.011665+00:00"
+  },
+  {
+    "changeset_id": 194043034,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:52.412594+00:00"
+  },
+  {
+    "changeset_id": 194042818,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:52.875342+00:00"
+  },
+  {
+    "changeset_id": 194042652,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:53.054164+00:00"
+  },
+  {
+    "changeset_id": 194042619,
+    "overpass_attempts": 1,
+    "meta_fetch_failures": 0,
+    "first_flagged_utc": "2026-12-31T06:21:53.514522+00:00"
   }
 ]
